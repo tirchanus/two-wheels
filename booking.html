@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <title>Booking Page</title>
+        <link rel="stylesheet" href="css/booking.css">
+        <style>
+            body{
+              background-repeat: no-repeat;
+  background-size: cover;
+            }
+        </style>
+    </head>
+    <body background="img/c4.jpg">
+
+
+
+        <div class="form-control">
+        <form action="booking.php" method="post">
+            <u><h2>Make a booking here...</h2></u>
+            <small>All fields are mandatory*</small>
+            <br><br>
+            <label for="vehicle">Select vehicle:</label>
+            <select name="vehicle" id="vehicle">
+                <option><i>Choose a vehicle...</i></option>
+                <option value="vehicle1">Vehicle1</option>
+                <option value="vehicle2">Vehicle2</option>
+                <option value="vehicle3">Vehicle3</option>
+                <option value="vehicle4">Vehicle4</option>
+                <option value="vehicle5">Vehicle5</option>
+            </select>
+            <br>
+            <label for="fullname">Fullname:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br>
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" name="phone" required>
+            <br>
+            <label for="pickup">Pickup location:</label>
+            <select name="pickup" id="pickup" required>
+                <option value=" ">Choose a location...</option>
+                <option value="Location1">Location1</option>
+                <option value="Location2">Location2</option>
+                <option value="Location3">Location3</option>
+                <option value="Location4">Location4</option>
+            </select>
+            <br>
+            <label for="pdate">Pickup date</label>
+            <input type="datetime-local" name="pdate" id="pdate" required>
+            <br><br>
+            <label for="ddate">Dropoff date</label>
+            <input type="datetime-local" name="ddate" id="ddate" required>
+            <br><br>
+            <input type="checkbox" name="seldrop" id="seldrop" onchange="toggle1()">
+            <label for="seldrop"><i>Dropoff at a different location</i></label>
+            
+            <div style="display:none;" id="display">
+                <br><br>
+            <label for="dropoff">Dropoff location:</label>
+            <select name="dropoff" id="dropoff">
+                <option value=" ">Choose a location...</option>
+                <option value="Location1">Location1</option>
+                <option value="Location2">Location2</option>
+                <option value="Location3">Location3</option>
+                <option value="Location4">Location4</option>
+            </select>
+            </div>
+            <br>
+            <input type="submit" value="Submit">
+           
+        </form>
+        </div>
+       <script>
+        var toggle2=0;
+        function toggle1(){
+            if(toggle2==0){
+                document.getElementById("display").style.display="block";
+                toggle2=1;
+            }else{
+                document.getElementById("display").style.display="none";
+                toggle2=0;
+            }
+            
+        }
+       </script>
+    </body>
+</html>
