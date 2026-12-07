@@ -34,7 +34,7 @@ RideEase/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/rideease.git
+   git clone https://github.com/tirchanus/two-wheels
    ```
 
 2. Move the project into your local PHP server directory (e.g. `htdocs` in XAMPP).
@@ -44,7 +44,7 @@ RideEase/
 4. Open your browser and visit:
 
    ```text
-   http://localhost/rideease/
+   http://localhost/two-wheels/
    ```
 
 ## 🎯 Project Objective
